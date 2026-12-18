@@ -8,13 +8,10 @@ https://github.com/pervertir/SillyTavern-Discord (MIT). New releases appear afte
 A copy is built into the page in case the list can't be reached. To use another list, change `LIVE` in `index.html`.
 
 ## Shop banners and brand-new items
-`shop.json` adds things the item list doesn't have yet. A banner needs an image address from Discord's servers:
+`shop.json` adds things the item list doesn't have yet: `banners`, `bundles`, and items in the same format as the main list.
+Item ids start with `d` (decoration), `n` (nameplate), `e` (effect) or `f` (frame). Banner images load from Discord's servers.
 
-```json
-{ "title": "Avengers: Doomsday", "image": "https://cdn.discordapp.com/...", "search": "Doom" }
-```
-
-`search` is what the banner shows when someone clicks it. Items use the same format as the main list.
+December 2026 item details were looked up on [Shop Archives](https://yapper.shop/).
 
 ## Host it on GitHub Pages
 1. Put these files in a public repository.
