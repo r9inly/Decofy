@@ -7,6 +7,15 @@ The page reads the newest item list each time it opens, and every 3 hours while 
 https://github.com/pervertir/SillyTavern-Discord (MIT). New releases appear after that list adds them.
 A copy is built into the page in case the list can't be reached. To use another list, change `LIVE` in `index.html`.
 
+## Shop banners and brand-new items
+`shop.json` adds things the item list doesn't have yet. A banner needs an image address from Discord's servers:
+
+```json
+{ "title": "Avengers: Doomsday", "image": "https://cdn.discordapp.com/...", "search": "Doom" }
+```
+
+`search` is what the banner shows when someone clicks it. Items use the same format as the main list.
+
 ## Host it on GitHub Pages
 1. Put these files in a public repository.
 2. Open Settings > Pages, choose "Deploy from a branch", then `main` and `/ (root)`.
