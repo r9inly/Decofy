@@ -1,6 +1,6 @@
 # Decofy
 
-A Discord profile try-on site. It is one file, `index.html`, with no build step.
+A Discord profile try-on site. There is no build step: `index.html` is the site, `studio.js` the banner, picture and emoji studios, and `tools.js` the other tools.
 
 ## New items
 The page reads the newest item list each time it opens, and every 3 hours while it stays open:
@@ -12,6 +12,9 @@ A copy is built into the page in case the list can't be reached. To use another 
 Item ids start with `d` (decoration), `n` (nameplate), `e` (effect) or `f` (frame). Banner images load from Discord's servers.
 
 December 2026 item details were looked up on [Shop Archives](https://yapper.shop/).
+
+## Community looks
+"Share my look" opens a new issue in this repository. A look shows on the site only after you add the label `approved` to its issue. Remove the label to take it down.
 
 ## Host it on GitHub Pages
 1. Put these files in a public repository.
