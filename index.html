@@ -1733,7 +1733,7 @@ const NM={deco:'Wreath',plate:'Nameplate',fx:'Drift',frame:'Frame'};
 const CAT=[];SETS.forEach(([s,m,c,d,e,h],n)=>Object.keys(TY).forEach(t=>CAT.push({id:t+n,t,name:s+' '+NM[t],set:s,m,c,d,e,h,n:n+1})));
 [['Alley Ears','ears','#4a3d52','#ffa7bd','purple'],['Lop Ears','rabbit','#f6ece6','#ffb3c5','pink'],['Little Horns','horns','#d8334a','#ff9a8c','red'],['Good Behaviour','halo','#ffd24a','#fff4c4','gold'],['Paper Crown','crown','#f3bd4b','#e2415c','gold'],['Ringed Planet','ring','#8ab6ff','#e4f0ff','blue']].forEach(([name,v,c,d,h],k)=>CAT.push({id:'x'+k,t:'deco',name,set:'Headwear',v,c,d,h}));
 // Discord items. Set CLIENT_ID to turn on "Log in with Discord".
-const CLIENT_ID='',LIVE='https://raw.githubusercontent.com/pervertir/SillyTavern-Discord/main/assets/collectibles/catalog.json';
+const CLIENT_ID='1583642898757320757',LIVE='https://raw.githubusercontent.com/pervertir/SillyTavern-Discord/main/assets/collectibles/catalog.json';
 const CDN='https://cdn.discordapp.com/',SH=CDN+'media/v1/collectibles-shop/';
 const okp=p=>typeof p=='string'&&/^[\w@][^\\?#:<>"\s]*$/.test(p)&&!p.split('/').some(x=>x=='.'||x=='..');
 const enc=p=>p.split('/').map(x=>encodeURIComponent(x).replace(/'/g,'%27')).join('/');
