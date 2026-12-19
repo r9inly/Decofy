@@ -1,28 +1,99 @@
-# Decofy
+<p align="center">
+  <a href="https://r9inly.github.io/Decofy/"><img src="decofy-banner.jpg" alt="Decofy" width="100%"></a>
+</p>
 
-A Discord profile try-on site. There is no build step: `index.html` is the site, `studio.js` the banner, picture and emoji studios, and `tools.js` the other tools.
+<h1 align="center">Try on every Discord decoration before you buy it</h1>
 
-## New items
-The page reads the newest item list each time it opens, and every 3 hours while it stays open:
-https://github.com/pervertir/SillyTavern-Discord (MIT). New releases appear after that list adds them.
-A copy is built into the page in case the list can't be reached. To use another list, change `LIVE` in `index.html`.
+<p align="center">
+  Decofy is a free website that shows how avatar decorations, nameplates, profile effects and frames look on <b>your</b> profile.
+</p>
 
-## Shop banners and brand-new items
-`shop.json` adds things the item list doesn't have yet: `banners`, `bundles`, and items in the same format as the main list.
-Item ids start with `d` (decoration), `n` (nameplate), `e` (effect) or `f` (frame). Banner images load from Discord's servers.
+<h3 align="center"><a href="https://r9inly.github.io/Decofy/">Open Decofy</a></h3>
 
-December 2026 item details were looked up on [Shop Archives](https://yapper.shop/).
+![Decofy's home page, with shop banners and a live profile preview](docs/home.jpg)
 
-## Community looks
-"Share my look" opens a new issue in this repository. A look shows on the site only after you add the label `approved` to its issue. Remove the label to take it down.
+## What it does
 
-## Host it on GitHub Pages
-1. Put these files in a public repository.
-2. Open Settings > Pages, choose "Deploy from a branch", then `main` and `/ (root)`.
+1. **Open the site.** There is nothing to install, and you don't need an account.
+2. **Log in with Discord if you want to.** Your name, picture, banner, server tag, badges and public connections fill in. Your own decorations stay off, so you start fresh.
+3. **Click an item to wear it, and click again to take it off.** The preview updates right away, with effects playing the way they do on Discord.
 
-## Log in with Discord
-1. Create an application at https://discord.com/developers/applications
-2. Under OAuth2, add your site's address as a redirect, for example `https://r9inly.github.io/Decofy/`.
-3. Put the Client ID in `CLIENT_ID` in `index.html`. The login button then appears.
-People are asked to share their basic profile and connections (`identify` and `connections`). Only connections set to show on their Discord profile appear, their own decorations are left off, and nothing is sent to a server. Discord does not give bios to websites.
-The Client ID is public. Never put a client secret, bot token or account token in this file.
+### Try things on
+- More than 1,500 avatar decorations, nameplates, profile effects and profile frames
+- Over 150 bundles you can wear in one click
+- Search, shop banners, newest items and a Shuffle button
+- Saved looks, share codes, undo and redo
+
+### Make your own
+| Tool | What it's for |
+| --- | --- |
+| [Banner studio](https://r9inly.github.io/Decofy/#banner) | Build a banner in layers and see it on a Discord-style profile |
+| [Picture studio](https://r9inly.github.io/Decofy/#avatar) | Build a profile picture and see it in chat, the member list and a call |
+| [Emoji studio](https://r9inly.github.io/Decofy/#emoji) | Cut a picture into emojis that line up |
+| [Text and markdown](https://r9inly.github.io/Decofy/#text) | Fancy fonts, colored text and a message preview |
+| [Embed builder](https://r9inly.github.io/Decofy/#embed) | Design an embed and copy the JSON |
+| [Rich Presence](https://r9inly.github.io/Decofy/#rpc) | Design your own activity and get the code to run it |
+| [Community looks](https://r9inly.github.io/Decofy/#community) | Wear looks other people made, or share yours |
+| [Profile lookup](https://r9inly.github.io/Decofy/#lookup) | See the profile of anyone who shares theirs on Lanyard |
+
+![Banner studio, with a live Discord-style preview](docs/banner-studio.jpg)
+
+It works on phones with touch controls, has light and dark mode, and exports pictures in up to 4K.
+
+## Your privacy
+
+- Decofy has no server and no database. Your profile and saved looks stay in your own browser.
+- Logging in shares your basic profile and your connections. Decofy can't read your messages, post as you or change your account.
+- Only connections you already show on your Discord profile appear.
+- If you share a look with the community, it becomes a public post in this repository. Your connections and uploaded pictures are left out.
+- Profile lookup sends the ID you type to [Lanyard](https://github.com/Phineas/lanyard). Pictures load from Discord, and fonts load from Google.
+
+## Good to know
+
+- Decofy only shows you how things look. To use an item on Discord, you still get it from Discord's shop.
+- Discord doesn't share bios, pronouns or every badge with websites, so you can type those in yourself.
+- Brand-new shop items can take a while to show up. If one is missing or looks wrong, [open an issue](https://github.com/r9inly/Decofy/issues).
+
+## For developers
+
+Plain HTML, CSS and JavaScript, with no build step.
+
+| File | What's in it |
+| --- | --- |
+| `index.html` | The site, the profile preview and the built-in item list |
+| `studio.js` | The banner, picture and emoji studios |
+| `tools.js` | Community looks, lookup, markdown, embeds and Rich Presence |
+| `shop.json` | Shop banners, bundles and new items the main list doesn't have yet |
+
+<details>
+<summary><b>Run your own copy</b></summary>
+
+1. Fork this repository.
+2. Open **Settings > Pages**, choose **Deploy from a branch**, then `main` and `/ (root)`.
+3. For Discord login, create an app at [discord.com/developers/applications](https://discord.com/developers/applications). Under **OAuth2**, add your site's address as a redirect, then put your Client ID in `CLIENT_ID` in `index.html`.
+4. In `tools.js`, change `REPO` to your own repository so community looks come from there.
+
+The Client ID is public. Never put a client secret, bot token or account token in these files.
+</details>
+
+<details>
+<summary><b>How new items get added</b></summary>
+
+The page reads the newest [item list](https://github.com/pervertir/SillyTavern-Discord) each time it opens, and every 3 hours while it stays open. A copy is built in, in case the list can't be reached.
+
+`shop.json` adds anything that list doesn't have yet, in the same format. Item ids start with `d` (decoration), `n` (nameplate), `e` (effect) or `f` (frame).
+</details>
+
+<details>
+<summary><b>How community looks are approved</b></summary>
+
+"Share my look" opens a new issue here. The look shows on the site once the issue has the `approved` label. Removing the label takes it down.
+</details>
+
+## Credits
+
+- Made by [r9inly](https://github.com/r9inly)
+- Item list from [pervertir/SillyTavern-Discord](https://github.com/pervertir/SillyTavern-Discord) (MIT, see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md))
+- December 2026 items looked up on [Shop Archives](https://yapper.shop/) and [Discosmetics](https://discosmetics.xyz/)
+
+Decofy is a fan-made site. It is not affiliated with or endorsed by Discord. Item art belongs to Discord and its partners, and loads from Discord's servers.
