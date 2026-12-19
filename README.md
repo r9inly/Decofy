@@ -18,6 +18,8 @@
 2. **Log in with Discord if you want to.** Your name, picture, banner, server tag, badges and public connections fill in. Your own decorations stay off, so you start fresh.
 3. **Click an item to wear it, and click again to take it off.** The preview updates right away, with effects playing the way they do on Discord.
 
+New to this? The [Help page](https://r9inly.github.io/Decofy/#help) explains everything in plain words and has a one-minute tour.
+
 ### Try things on
 - More than 1,500 avatar decorations, nameplates, profile effects and profile frames
 - Over 150 bundles you can wear in one click
@@ -39,6 +41,22 @@
 ![Banner studio, with a live Discord-style preview](docs/banner-studio.jpg)
 
 It works on phones with touch controls, has light and dark mode, and exports pictures in up to 4K.
+
+## How is this better than Discord's own preview?
+
+Discord's shop already lets you preview an item on your profile before you buy it. Decofy is made for planning a whole look, and for playing around when you aren't ready to buy.
+
+| | What Decofy adds |
+| --- | --- |
+| **Mix anything** | Wear a decoration, nameplate, effect and frame together, even when they come from different collections |
+| **Older items too** | Try on items from collections that have already left the shop |
+| **No account needed** | Open the site and start clicking. Logging in is optional |
+| **Change the rest of your profile** | Test a new picture, banner, name style, colors, roles and bio alongside the items |
+| **Make your own art** | Build banners, profile pictures and emojis, then download them |
+| **Keep and share looks** | Save the looks you like and send a friend a code so they can see them too |
+| **Find ideas** | Search everything at once, press Shuffle, or wear looks other people made |
+
+**What Discord's shop does better:** it's the only one of the two where you can buy and use an item. It also has the final prices, and it gets new items first. Discord's own preview is the most exact, so check it there before you pay.
 
 ## Your privacy
 
@@ -62,7 +80,7 @@ Plain HTML, CSS and JavaScript, with no build step.
 | --- | --- |
 | `index.html` | The site, the profile preview and the built-in item list |
 | `studio.js` | The banner, picture and emoji studios |
-| `tools.js` | Community looks, lookup, markdown, embeds and Rich Presence |
+| `tools.js` | Community looks, lookup, markdown, embeds, Rich Presence, help and the tour |
 | `shop.json` | Shop banners, bundles and new items the main list doesn't have yet |
 
 <details>
