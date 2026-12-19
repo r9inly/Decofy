@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.7",
+    "date": "2026-12-19",
+    "title": "A cleaner Surprise me",
+    "changes": [
+      "Surprise me now keeps the Decofy logo as the picture.",
+      "The banner stays plain, with a new color each time."
+    ]
+  },
+  {
     "version": "1.6",
     "date": "2026-12-19",
     "title": "Updates and What's new",

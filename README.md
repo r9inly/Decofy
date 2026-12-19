@@ -124,7 +124,7 @@ The page reads the newest [item list](https://github.com/pervertir/SillyTavern-D
 
 ```json
   {
-    "version": "1.7",
+    "version": "1.8",
     "date": "2026-12-20",
     "title": "What you added",
     "changes": [
