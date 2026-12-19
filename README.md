@@ -12,7 +12,18 @@
 
 ![Decofy's home page, with shop banners and a live profile preview](docs/home.jpg)
 
-## Discord's shop preview vs Decofy
+## How is Decofy better than Discord's shop preview?
+
+Discord's shop is made for buying. Decofy is made for trying things on.
+
+- **You see your whole look.** Mix a decoration, nameplate, effect and frame from any collection, all on one profile.
+- **You get more to try.** Items from collections that already left the shop are here too.
+- **You can change everything else.** Try a new picture, banner, name style, colors and bio with your items.
+- **You can make your own.** Build banners, profile pictures and emojis, then download them.
+- **You can share it.** Save your looks and send a friend a code.
+- **You don't need an account.** Open the site and click.
+
+### Side by side
 
 | | Discord's shop preview | Decofy |
 | --- | --- | --- |
