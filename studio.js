@@ -34,7 +34,7 @@ const CROP=['none','circle','rounded','heart','star','hexagon','flower','burst',
 function studio(el,kind,W,H){const ban=kind=='banner',key='decofy-'+kind,q=s=>el.querySelector(s),id=s=>kind+'-'+s;
 const fresh=()=>({...START[ban?'Decofy':'Galaxy'](),ang:0,fade:0,cut:'none',tint:0,tc:'#574ffa',crop:'none',rw:0,rc:'#ffffff',deco:''});
 const okL=l=>l&&['shape','pat','text','img'].includes(l.k)&&(l.k=='shape'?SH[l.s]:l.k=='pat'?PAT.includes(l.s):l.k=='text'?FONTS[l.f]:/^data:image\//.test(l.src));
-const load=o=>o&&Array.isArray(o.l)?{...fresh(),...o,l:o.l.filter(okL)}:fresh();
+const load=o=>o&&Array.isArray(o.l)?{...fresh(),...o,deco:'',l:o.l.filter(okL)}:fresh();
 let d=load(ls.get(key)),sel=null,hist=[JSON.stringify(d)],at=0,saved=ls.get(key+'s')||[];
 el.innerHTML=`<h1>${ban?'Banner studio':'Picture studio'}</h1><p class="soft">${ban?'Build a banner in layers. Drag to move, drag the corner dot to resize and turn. On a phone, pinch with two fingers.':'Build a profile picture in layers. Drag to move, pinch or use the corner dot to resize and turn. Discord crops it to the circle.'}</p>
 <div class="cv ${kind}"><canvas width="${W}" height="${H}" tabindex="0" aria-label="${ban?'Banner':'Picture'} canvas. Arrow keys move the selected layer."></canvas></div>
@@ -48,8 +48,7 @@ el.innerHTML=`<h1>${ban?'Banner studio':'Picture studio'}</h1><p class="soft">${
 <div><h3>Background</h3><div class="two"><label>Color 1<input type="color" id="${id('a')}" data-d="a"></label><label>Color 2<input type="color" id="${id('b')}" data-d="b"></label></div>
 <h3>Layers</h3><div class="lays"></div><div class="props"></div>
 <h3>Finishing touches</h3>${ban?`<label style="display:flex;gap:10px;align-items:center;min-height:44px"><input type="checkbox" class="spot" checked style="width:20px;height:20px;accent-color:var(--hot)">Show where your picture sits</label><label>Melt into the card color<input type="range" id="${id('fade')}" data-d="fade" min="0" max="100"></label><label>Bottom edge<select id="${id('cut')}" data-d="cut">${['none','curve','wave','drip','zigzag'].map(c=>`<option value="${c}">${c=='none'?'Straight':cap(c)}</option>`).join('')}</select></label>`
-:`<label>Cut to a shape<select id="${id('crop')}" data-d="crop">${CROP.map(c=>`<option value="${c}">${c=='none'?'No cut':cap(c)}</option>`).join('')}</select></label><div class="two"><label>Ring width<input type="range" id="${id('rw')}" data-d="rw" min="0" max="12"></label><label>Ring color<input type="color" id="${id('rc')}" data-d="rc"></label></div>
-<label>Built-in decoration, free to keep<select id="${id('deco')}" data-d="deco"><option value="">None</option>${CAT.filter(i=>i.t=='deco').map(i=>`<option value="${i.id}">${esc(i.name)}</option>`).join('')}</select></label>`}
+:`<label>Cut to a shape<select id="${id('crop')}" data-d="crop">${CROP.map(c=>`<option value="${c}">${c=='none'?'No cut':cap(c)}</option>`).join('')}</select></label><div class="two"><label>Ring width<input type="range" id="${id('rw')}" data-d="rw" min="0" max="12"></label><label>Ring color<input type="color" id="${id('rc')}" data-d="rc"></label></div>`}
 <div class="two"><label>Single tint<input type="range" id="${id('tint')}" data-d="tint" min="0" max="100"></label><label>Tint color<input type="color" id="${id('tc')}" data-d="tc"></label></div>
 <h3>Saved here</h3><div class="saved"></div></div></div>`;
 const cv=q('.cv canvas'),x=cv.getContext('2d'),tmp=document.createElement('canvas');tmp.width=W;tmp.height=H;const y=tmp.getContext('2d');
