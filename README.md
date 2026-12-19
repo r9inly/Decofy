@@ -24,4 +24,5 @@ December 2026 item details were looked up on [Shop Archives](https://yapper.shop
 1. Create an application at https://discord.com/developers/applications
 2. Under OAuth2, add your site's address as a redirect, for example `https://r9inly.github.io/Decofy/`.
 3. Put the Client ID in `CLIENT_ID` in `index.html`. The login button then appears.
+People are asked to share their basic profile and connections (`identify` and `connections`). Only connections set to show on their Discord profile appear, their own decorations are left off, and nothing is sent to a server. Discord does not give bios to websites.
 The Client ID is public. Never put a client secret, bot token or account token in this file.
