@@ -1906,4 +1906,4 @@ if(!window.claude){$('#png').hidden=false;dl={save:async({filename,data})=>{cons
 $('#png').onclick=async()=>{let b;say('Drawing your image…');try{b=await png()}catch{return say('Discord does not let web pages save its art. Take a screenshot of the card instead.')}try{await dl.save({filename:'my-profile.png',data:b});say('Image saved.')}catch{say('The image was not saved.')}};
 }
 </script>
-<script src="studio.js"></script><script src="tools.js"></script></body></html>
+<script src="studio.js?v=abf3bc6f"></script><script src="tools.js?v=9b04f851"></script></body></html>
