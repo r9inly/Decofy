@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.8",
+    "date": "2026-12-19",
+    "title": "Real badges and connections",
+    "changes": [
+      "Badges use Discord's own images, with all the new ones like account age, game time and gifting.",
+      "Click the badges on the card to pick them and drag them into order.",
+      "Connections look like they do on Discord, with an icon for each site."
+    ]
+  },
+  {
     "version": "1.7",
     "date": "2026-12-19",
     "title": "A cleaner Surprise me",

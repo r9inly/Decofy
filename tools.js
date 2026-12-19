@@ -148,3 +148,28 @@ addEventListener('click',e=>{if(e.target.closest?.('#upd [data-u=no]')&&!ready&&
 setInterval(()=>{if(!document.hidden)check()},6e5);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-last>6e4)check()});addEventListener('pageshow',e=>{if(e.persisted)check()});
 check();
 }
+
+/* ---------- badges: a panel to pick, remove and reorder them ---------- */
+{
+const {$,$$,esc,BG,BDG,bic,set}=DF,S=()=>DF.S();let d,from;
+const fam={};for(const [g,one,l] of BG)if(one)for(const b of l)fam[b[0]]=g;
+const tog=k=>{const a=S().bdg;if(a.includes(k))return set({bdg:a.filter(x=>x!=k)});const i=a.findIndex(x=>fam[k]&&fam[x]==fam[k]),n=a.slice();if(i>=0)n[i]=k;else n.push(k);set({bdg:n})};
+const draw=()=>{if(!d)return;const a=S().bdg,f=document.activeElement?.dataset?.w;d.querySelector('.bwear').innerHTML=a.length?a.map((k,i)=>`<button data-w="${k}" title="${esc(BDG[k][0])}" aria-label="${esc(BDG[k][0])}, number ${i+1}. Click to remove, or use the arrow keys to move it">${bic(k)}</button>`).join(''):'<p>No badges yet. Pick some below.</p>';
+d.querySelectorAll('[data-b]').forEach(b=>b.setAttribute('aria-pressed',a.includes(b.dataset.b)));if(f)d.querySelector(`[data-w="${f}"]`)?.focus()};
+const shut=()=>{d?.close()};
+const open=b=>{from=b;if(!d){d=document.createElement('dialog');d.id='bdd';d.setAttribute('aria-labelledby','bdt');d.innerHTML=`<header><h2 id="bdt">Customize your badges</h2><button class="x" aria-label="Close">×</button></header><p>Drag to reorder. Click one to take it off. Your first six show on your profile.</p><div class="bwear"></div><h3>Add badges</h3>${BG.filter(g=>g[0]).map(([g,one,l])=>`<h4>${g}${one?' <small>pick one</small>':''}</h4><div class="ball">${l.map(([k,n])=>`<button data-b="${k}" title="${esc(n)}" aria-label="${esc(n)}">${bic(k)}</button>`).join('')}</div>`).join('')}<footer><button data-c>Remove all</button><button class="hot" data-ok>Done</button></footer>`;document.body.append(d);
+d.addEventListener('click',e=>{e.stopPropagation();const b=e.target.closest('button');if(e.target==d||b?.matches('.x,[data-ok]'))return shut();if(!b)return;if(b.dataset.b){tog(b.dataset.b);draw()}else if('c' in b.dataset){set({bdg:[]});draw()}else if(b.dataset.w&&e.detail==0){tog(b.dataset.w);draw()}});
+d.addEventListener('close',()=>from?.isConnected&&from.focus?.({preventScroll:true}));
+d.addEventListener('keydown',e=>{const k=e.target.dataset?.w,s={ArrowLeft:-1,ArrowRight:1}[e.key];if(!k||!s)return;e.preventDefault();const a=S().bdg.slice(),i=a.indexOf(k),j=i+s;if(a[j]===undefined)return;[a[i],a[j]]=[a[j],a[i]];set({bdg:a});draw()});
+const w=d.querySelector('.bwear');let g=null;
+w.addEventListener('pointerdown',e=>{const b=e.target.closest('button');if(!b||e.button)return;g={b,x:e.clientX,y:e.clientY,on:0};w.setPointerCapture(e.pointerId)});
+w.addEventListener('pointermove',e=>{if(!g)return;const X=e.clientX-g.x,Y=e.clientY-g.y;if(!g.on&&Math.hypot(X,Y)<6)return;g.on=1;g.b.classList.add('drag');const o=[...w.children].find(c=>{const r=c.getBoundingClientRect();return c!=g.b&&e.clientX>r.left&&e.clientX<r.right&&e.clientY>r.top&&e.clientY<r.bottom});if(o){const l=[...w.children];l.indexOf(o)>l.indexOf(g.b)?o.after(g.b):o.before(g.b)}});
+const up=()=>{if(!g)return;const q=g;g=null;q.b.classList.remove('drag');if(q.on){set({bdg:[...w.children].map(c=>c.dataset.w)});draw()}else{tog(q.b.dataset.w);draw()}};w.addEventListener('pointerup',up);w.addEventListener('pointercancel',()=>{g=null;draw()})}
+draw();d.showModal()};
+document.addEventListener('click',e=>{const b=e.target.closest?.('[data-badges]');if(b){e.stopPropagation();open(b)}},true);
+/* connections: the button on the card opens a small form */
+const f=document.createElement('dialog');f.id='cnd';f.setAttribute('aria-labelledby','cnt3');f.innerHTML=`<form method="dialog"><header><h2 id="cnt3">Add a connection</h2><button type="button" class="x" aria-label="Close">×</button></header><div class="cng">${Object.entries(DF.CN).map(([k,c],i)=>`<label title="${c[0]}"><input type="radio" name="cn" value="${k}"${i?'':' checked'} aria-label="${c[0]}">${DF.cnI(k)}</label>`).join('')}</div><label>Your name on <b class="cnw">Roblox</b><input class="cnv" maxlength="50" autocomplete="off"></label><footer><button class="hot">Add</button></footer></form>`;document.body.append(f);
+const q=s=>f.querySelector(s),pick=()=>f.querySelector('input[name=cn]:checked').value;f.addEventListener('change',e=>{if(e.target.name=='cn')q('.cnw').textContent=DF.CN[pick()][0]});
+f.addEventListener('click',e=>{e.stopPropagation();if(e.target==f||e.target.closest('.x'))f.close()});q('form').onsubmit=e=>{const n=q('.cnv').value.trim();if(!n){e.preventDefault();q('.cnv').focus();return}if(S().con.length<20)set({con:[...S().con,[pick(),n,'']]});q('.cnv').value=''};
+document.addEventListener('click',e=>{if(e.target.closest?.('[data-addcon]')){e.stopPropagation();f.showModal()}},true);
+}

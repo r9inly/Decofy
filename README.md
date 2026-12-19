@@ -124,7 +124,7 @@ The page reads the newest [item list](https://github.com/pervertir/SillyTavern-D
 
 ```json
   {
-    "version": "1.8",
+    "version": "2.1",
     "date": "2026-12-20",
     "title": "What you added",
     "changes": [
@@ -149,6 +149,7 @@ Anyone with Decofy open gets an **Update** button within about 10 minutes, or wh
 
 - Made by [r9inly](https://github.com/r9inly)
 - Item list from [pervertir/SillyTavern-Discord](https://github.com/pervertir/SillyTavern-Discord) (MIT, see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md))
+- Badge list from [mezotv/discord-badges](https://github.com/mezotv/discord-badges) (MIT), connection icons from [Simple Icons](https://simpleicons.org/) (CC0)
 - December 2026 items looked up on [Shop Archives](https://yapper.shop/) and [Discosmetics](https://discosmetics.xyz/)
 
 Decofy is a fan-made site. It is not affiliated with or endorsed by Discord. Item art belongs to Discord and its partners, and loads from Discord's servers.
