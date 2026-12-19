@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0",
+    "date": "2026-12-19",
+    "title": "Buy on Discord",
+    "changes": [
+      "Every bundle has a Buy on Discord button that takes you to Discord's shop.",
+      "There is one under the preview too, for everything you have on."
+    ]
+  },
+  {
     "version": "1.9",
     "date": "2026-12-19",
     "title": "Bundles work again",

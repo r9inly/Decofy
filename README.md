@@ -51,6 +51,7 @@ New to this? The [Help page](https://r9inly.github.io/Decofy/#help) explains eve
 ### Try things on
 - More than 1,500 avatar decorations, nameplates, profile effects and profile frames
 - Over 150 bundles you can wear in one click
+- Buy on Discord buttons that open the item in Discord's shop
 - Search, shop banners, newest items and a Shuffle button
 - Saved looks, share codes, undo and redo
 - A [What's new](https://r9inly.github.io/Decofy/#news) page, with an Update button when there's a newer version
