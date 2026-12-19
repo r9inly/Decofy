@@ -12,6 +12,23 @@
 
 ![Decofy's home page, with shop banners and a live profile preview](docs/home.jpg)
 
+## Discord's shop preview vs Decofy
+
+| | Discord's shop preview | Decofy |
+| --- | --- | --- |
+| **See an item on your profile** | ✅ Yes | ✅ Yes |
+| **Mixing items** | Mostly one item or bundle at a time | ✅ Any decoration, nameplate, effect and frame together |
+| **Items that left the shop** | ❌ Only what's in the shop now | ✅ Older collections too |
+| **Account** | Needs a Discord account | ✅ Works without one |
+| **Trying a new picture, banner, colors or bio with the item** | ❌ Not part of the shop | ✅ Change it all on the same card |
+| **Making your own banner, picture or emojis** | ❌ Not part of the shop | ✅ Three studios, with downloads |
+| **Sending a friend your whole look** | ❌ Not part of the shop | ✅ Copy a share code |
+| **Looks made by other people** | ❌ Not part of the shop | ✅ Community looks |
+| **Buying and using the item** | ✅ Yes | ❌ No, Decofy is only for trying on |
+| **New items** | ✅ Shows them first | Can take a while to show up |
+
+**In short:** use Decofy to plan your whole look for free, then use Discord's shop to buy it. Discord's own preview is the most exact, so check it there before you pay.
+
 ## What it does
 
 1. **Open the site.** There is nothing to install, and you don't need an account.
@@ -41,22 +58,6 @@ New to this? The [Help page](https://r9inly.github.io/Decofy/#help) explains eve
 ![Banner studio, with a live Discord-style preview](docs/banner-studio.jpg)
 
 It works on phones with touch controls, has light and dark mode, and exports pictures in up to 4K.
-
-## How is this better than Discord's own preview?
-
-Discord's shop already lets you preview an item on your profile before you buy it. Decofy is made for planning a whole look, and for playing around when you aren't ready to buy.
-
-| | What Decofy adds |
-| --- | --- |
-| **Mix anything** | Wear a decoration, nameplate, effect and frame together, even when they come from different collections |
-| **Older items too** | Try on items from collections that have already left the shop |
-| **No account needed** | Open the site and start clicking. Logging in is optional |
-| **Change the rest of your profile** | Test a new picture, banner, name style, colors, roles and bio alongside the items |
-| **Make your own art** | Build banners, profile pictures and emojis, then download them |
-| **Keep and share looks** | Save the looks you like and send a friend a code so they can see them too |
-| **Find ideas** | Search everything at once, press Shuffle, or wear looks other people made |
-
-**What Discord's shop does better:** it's the only one of the two where you can buy and use an item. It also has the final prices, and it gets new items first. Discord's own preview is the most exact, so check it there before you pay.
 
 ## Your privacy
 
