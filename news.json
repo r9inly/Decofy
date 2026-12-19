@@ -1,5 +1,17 @@
 [
   {
+    "version": "2.1",
+    "date": "2026-12-19",
+    "title": "New studios",
+    "changes": [
+      "The banner, picture and emoji studios are rebuilt, with your profile shown live next to what you're making.",
+      "23 name logos, more shapes, outlines, glows, effects, and a bottom edge you can shape.",
+      "Cut your picture into bumps, hearts, stars and more.",
+      "GIFs now move in every browser. Short videos work too.",
+      "Every page and button explains what it does."
+    ]
+  },
+  {
     "version": "2.0",
     "date": "2026-12-19",
     "title": "Buy on Discord",

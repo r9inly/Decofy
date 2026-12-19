@@ -59,9 +59,9 @@ New to this? The [Help page](https://r9inly.github.io/Decofy/#help) explains eve
 ### Make your own
 | Tool | What it's for |
 | --- | --- |
-| [Banner studio](https://r9inly.github.io/Decofy/#banner) | Build a banner in layers and see it on a Discord-style profile |
-| [Picture studio](https://r9inly.github.io/Decofy/#avatar) | Build a profile picture and see it in chat, the member list and a call |
-| [Emoji studio](https://r9inly.github.io/Decofy/#emoji) | Cut a picture into emojis that line up |
+| [Banner studio](https://r9inly.github.io/Decofy/#banner) | Build a banner in layers, with name logos, GIFs and a live profile next to it |
+| [Picture studio](https://r9inly.github.io/Decofy/#avatar) | Build a profile picture, cut it to a shape and see it at every size |
+| [Emoji studio](https://r9inly.github.io/Decofy/#emoji) | Cut a picture into emojis that line up, or grab one from a code |
 | [Text and markdown](https://r9inly.github.io/Decofy/#text) | Fancy fonts, colored text and a message preview |
 | [Embed builder](https://r9inly.github.io/Decofy/#embed) | Design an embed and copy the JSON |
 | [Rich Presence](https://r9inly.github.io/Decofy/#rpc) | Design your own activity and get the code to run it |
@@ -94,6 +94,7 @@ Plain HTML, CSS and JavaScript, with no build step.
 | --- | --- |
 | `index.html` | The site, the profile preview and the built-in item list |
 | `studio.js` | The banner, picture and emoji studios |
+| `gif.js` | Reads and writes GIFs |
 | `tools.js` | Community looks, lookup, markdown, embeds, Rich Presence, help and the tour |
 | `news.json` | The What's new list. A new version at the top offers everyone an update |
 | `shop.json` | Shop banners, bundles and new items the main list doesn't have yet |
@@ -125,7 +126,7 @@ The page reads the newest [item list](https://github.com/pervertir/SillyTavern-D
 
 ```json
   {
-    "version": "2.1",
+    "version": "2.2",
     "date": "2026-12-20",
     "title": "What you added",
     "changes": [
