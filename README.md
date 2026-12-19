@@ -53,6 +53,7 @@ New to this? The [Help page](https://r9inly.github.io/Decofy/#help) explains eve
 - Over 150 bundles you can wear in one click
 - Search, shop banners, newest items and a Shuffle button
 - Saved looks, share codes, undo and redo
+- A [What's new](https://r9inly.github.io/Decofy/#news) page, with an Update button when there's a newer version
 
 ### Make your own
 | Tool | What it's for |
@@ -93,6 +94,7 @@ Plain HTML, CSS and JavaScript, with no build step.
 | `index.html` | The site, the profile preview and the built-in item list |
 | `studio.js` | The banner, picture and emoji studios |
 | `tools.js` | Community looks, lookup, markdown, embeds, Rich Presence, help and the tour |
+| `news.json` | The What's new list. A new version at the top offers everyone an update |
 | `shop.json` | Shop banners, bundles and new items the main list doesn't have yet |
 
 <details>
@@ -112,6 +114,29 @@ The Client ID is public. Never put a client secret, bot token or account token i
 The page reads the newest [item list](https://github.com/pervertir/SillyTavern-Discord) each time it opens, and every 3 hours while it stays open. A copy is built in, in case the list can't be reached.
 
 `shop.json` adds anything that list doesn't have yet, in the same format. Item ids start with `d` (decoration), `n` (nameplate), `e` (effect) or `f` (frame).
+</details>
+
+<details>
+<summary><b>How to post an update</b></summary>
+
+1. Open [news.json](news.json) and press the pencil to edit it.
+2. Under the first `[`, paste this and change the words. The version has to be a new one.
+
+```json
+  {
+    "version": "1.7",
+    "date": "2026-12-20",
+    "title": "What you added",
+    "changes": [
+      "First thing that changed.",
+      "Second thing that changed."
+    ]
+  },
+```
+
+3. Press **Commit changes** and wait a minute or two.
+
+Anyone with Decofy open gets an **Update** button within about 10 minutes, or when they come back to the tab. People who open it later see a note that links to What's new. Changes without a new version in `news.json` still go live, but nobody gets the button.
 </details>
 
 <details>
